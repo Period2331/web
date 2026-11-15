@@ -924,3 +924,9 @@ footer {
     color: inherit;
     text-decoration: none;
 }
+
+/* 局部放大文字 */
+.big-text {
+    font-size: 1.35em; /* 1.35em 代表比原本的標題再大 1.35 倍，可自行微調 */
+    font-weight: 700;
+}
