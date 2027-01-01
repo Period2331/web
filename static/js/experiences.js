@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', function () {
-    const experienceListContainer = document.querySelector('.experience-list');
+    const experienceListContainer = document.querySelector('#experience .experience-list');
     const filterContainer = document.getElementById('filter-container');
 
     // 全域變數儲存所有資料，以便重複篩選使用
@@ -91,7 +91,7 @@ document.addEventListener('DOMContentLoaded', function () {
             // 綁定點擊事件
             btn.addEventListener('click', () => {
                 // 1. 移除其他按鈕的 active 樣式
-                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                filterContainer.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
                 // 2. 加上當前按鈕 active
                 btn.classList.add('active');
                 // 3. 執行篩選

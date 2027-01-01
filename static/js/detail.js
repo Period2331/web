@@ -19,6 +19,9 @@ document.addEventListener('DOMContentLoaded', function() {
         if (source === 'experiences') {
             // 如果來源是活動經歷，跳回 id="experience"
             backBtn.href = "index.html#experience";
+        } else if (source === 'design') {
+            // 如果來源是設計作品，跳回 id="design"
+            backBtn.href = "index.html#design";
         } else {
             // 預設 (包含 teaching) 跳回 id="develop" (因為你的教學區塊在開發區塊附近)
             backBtn.href = "index.html#develop";

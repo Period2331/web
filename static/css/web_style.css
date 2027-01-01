@@ -62,6 +62,24 @@ body {
     backdrop-filter: blur(10px);
 }
 
+@media (max-width: 767.98px) {
+    .navbar-custom {
+        max-width: calc(100% - 24px);
+        padding: 0.4rem 0.75rem;
+    }
+
+    .navbar-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-link {
+        padding: 0.4rem 0.7rem;
+        font-size: 0.9rem;
+        white-space: nowrap;
+    }
+}
+
 /* Section 隱藏/顯示的修正 */
 section {
     display: none; /* 預設完全不佔據空間 */
